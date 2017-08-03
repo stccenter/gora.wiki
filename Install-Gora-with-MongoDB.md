@@ -45,14 +45,19 @@ The Apache Gora open source framework provides an in-memory data model and persi
 ```
 
 * Compile Gora with the command: 
+```
     $ mvn clean install
+```
 * If you have already compiled Gora, use the following command instead: 
+```
     $ mvn clean install -DskipTests
+```
 * Make sure you start Hbase shell before using Gora, start Hbase shell using the commands: 
+```
     $ cd hbase
     $ bin/start-hbase.sh
     $ bin/hbase shell
-
+```
 ******Downloading and Installing MongoDB******
 * To download MongoDB, go to: https://www.mongodb.com/download-center#community
 * To install MongoDB, go to: https://treehouse.github.io/installation-guides/mac/mongo-mac.html
@@ -61,7 +66,7 @@ The Apache Gora open source framework provides an in-memory data model and persi
 * Make sure you have MongoDB installed and working on your machine
 * Change gora.properties to have MongoDB as the default database. Modify gora.properties file as follows: https://github.com/apache/gora/blob/master/gora-mongodb/src/test/conf/gora.properties
 * As a default, Gora does not have a mapping file for MongoDB. Create gora-mongodb-mapping.xml file. This is an example of a mapping file for MongoDB: 
-
+```
 <gora-otd>
 
   <class name="org.apache.gora.tutorial.log.generated.Pageview" keyClass="java.lang.Long" document="AccessLog">
@@ -82,15 +87,18 @@ The Apache Gora open source framework provides an in-memory data model and persi
   </class>
 
 </gora-otd>
-
+```
 * Add gora-mongodb artifact to pom.xml file as follows:
+```
 <dependency>
       <groupId>org.apache.gora</groupId>
       <artifactId>gora-mongodb</artifactId>
       <version>${project.version}</version>
     </dependency>
+```
 Replace ${project.version} by MongoDB version 
 * Edit the file /etc/hosts as follows:
+```
 ##
 # Host Database
 #
@@ -102,14 +110,17 @@ Replace ${project.version} by MongoDB version
 255.255.255.255                broadcasthost
 ::1             localhost
 fe80::1%lo0     localhost
-
+```
 make sure your replace “LMC-056430” by your computer name. 
 * If you have already compiled Gora, recompile using the command: 
+```
     $ mvn clean install –DskipTests
+```
 * Make sure you start your MongoDB shell before using Gora. To start MongoDB shell, use the command:
+```
     $ cd mongodb
     $ ./bin/mongo
-
+```
 ******Common Errors in Gora******
 1- Java Mismatch error 
 ![](file:///Users/larakamal/Dropbox/Screenshots/Screenshot%202017-08-03%2014.07.18.png)
