@@ -124,6 +124,7 @@ $ ./bin/mongo
 ******Common Errors in Gora******
 
 1- Java Mismatch error 
+
 ![](https://raw.githubusercontent.com/stccenter/gora/master/Images/java-mismatch-error.png)
 
 To fix this error, change the JAVA_HOME environment by the following command: 
@@ -132,13 +133,19 @@ For more information about this error, visit https://stackoverflow.com/questions
 
 2- Unable to load native-hadoop library for your platform error
 
+![](https://raw.githubusercontent.com/stccenter/gora/master/Images/hadoop_library_error.png)
+
 To fix this error, make sure you start your shell before using Gora 
 
 3- Connection refused error
 
+![](https://raw.githubusercontent.com/stccenter/gora/master/Images/connection_refuse_error.png)
+
 To fix this error, enable Remote Login. In mac, go to Apple -> System Preference -> Sharing and check Remote Login
 
 4- Class path contains multiple SLF4J bindings error
+
+![](https://raw.githubusercontent.com/stccenter/gora/master/Images/multiple_file_error.png)
 
 To fix this error, Remove slf4j-simple-1.6.6.jar file 
 
