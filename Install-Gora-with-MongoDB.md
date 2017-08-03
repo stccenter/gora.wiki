@@ -46,17 +46,17 @@ The Apache Gora open source framework provides an in-memory data model and persi
 
 * Compile Gora with the command: 
 ```
-    $ mvn clean install
+$ mvn clean install
 ```
 * If you have already compiled Gora, use the following command instead: 
 ```
-    $ mvn clean install -DskipTests
+$ mvn clean install -DskipTests
 ```
 * Make sure you start Hbase shell before using Gora, start Hbase shell using the commands: 
 ```
-    $ cd hbase
-    $ bin/start-hbase.sh
-    $ bin/hbase shell
+$ cd hbase
+$ bin/start-hbase.sh
+$ bin/hbase shell
 ```
 ******Downloading and Installing MongoDB******
 * To download MongoDB, go to: https://www.mongodb.com/download-center#community
@@ -96,7 +96,7 @@ The Apache Gora open source framework provides an in-memory data model and persi
       <version>${project.version}</version>
     </dependency>
 ```
-Replace ${project.version} by MongoDB version 
+  Replace ${project.version} by MongoDB version 
 * Edit the file /etc/hosts as follows:
 ```
 ##
@@ -114,16 +114,16 @@ fe80::1%lo0     localhost
 make sure your replace “LMC-056430” by your computer name. 
 * If you have already compiled Gora, recompile using the command: 
 ```
-    $ mvn clean install –DskipTests
+$ mvn clean install –DskipTests
 ```
 * Make sure you start your MongoDB shell before using Gora. To start MongoDB shell, use the command:
 ```
-    $ cd mongodb
-    $ ./bin/mongo
+$ cd mongodb
+$ ./bin/mongo
 ```
 ******Common Errors in Gora******
 1- Java Mismatch error 
-![](file:///Users/larakamal/Dropbox/Screenshots/Screenshot%202017-08-03%2014.07.18.png)
+
 To fix this error, change the JAVA_HOME environment by the following command: 
 Export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk /Contents/Home
 For more information about this error, visit https://stackoverflow.com/questions/10382929/how-to-fix-java-lang-unsupportedclassversionerror-unsupported-major-minor-versi
