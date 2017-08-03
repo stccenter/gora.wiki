@@ -124,7 +124,7 @@ $ ./bin/mongo
 ******Common Errors in Gora******
 
 1- Java Mismatch error 
-![](http://imgur.com/a/hGsHo)
+![alt tag](http://imgur.com/a/hGsHo)
 
 To fix this error, change the JAVA_HOME environment by the following command: 
 Export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk /Contents/Home
