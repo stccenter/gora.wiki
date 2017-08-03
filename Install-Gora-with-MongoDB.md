@@ -122,8 +122,9 @@ $ cd mongodb
 $ ./bin/mongo
 ```
 ******Common Errors in Gora******
-1- Java Mismatch error 
 
+1- Java Mismatch error 
+![Alt text](file:///Users/larakamal/Dropbox/Screenshots/Screenshot%202017-08-03%2014.07.18.png?raw=true)
 To fix this error, change the JAVA_HOME environment by the following command: 
 Export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk /Contents/Home
 For more information about this error, visit https://stackoverflow.com/questions/10382929/how-to-fix-java-lang-unsupportedclassversionerror-unsupported-major-minor-versi
