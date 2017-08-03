@@ -41,8 +41,8 @@ The Apache Gora open source framework provides an in-memory data model and persi
     <field name="metric" family="common" qualifier="metric"/>
   </class>
 
-</gora-otd> ```
-
+</gora-otd> 
+```
 
 * Compile Gora with the command: 
     $ mvn clean install
