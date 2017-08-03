@@ -108,7 +108,24 @@ make sure your replace “LMC-056430” by your computer name.
     $ cd mongodb
     $ ./bin/mongo
 
+******Common Errors in Gora******
+1- Java Mismatch error 
+![](file:///Users/larakamal/Dropbox/Screenshots/Screenshot%202017-08-03%2014.07.18.png)
+To fix this error, change the JAVA_HOME environment by the following command: 
+Export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk /Contents/Home
+For more information about this error, visit https://stackoverflow.com/questions/10382929/how-to-fix-java-lang-unsupportedclassversionerror-unsupported-major-minor-versi
 
+2- Unable to load native-hadoop library for your platform error
 
+To fix this error, make sure you start your shell before using Gora 
 
+3- Connection refused error
+
+To fix this error, enable Remote Login. In mac, go to Apple -> System Preference -> Sharing and check Remote Login
+
+4- Class path contains multiple SLF4J bindings error
+
+To fix this error, Remove slf4j-simple-1.6.6.jar file 
+
+ 
 
