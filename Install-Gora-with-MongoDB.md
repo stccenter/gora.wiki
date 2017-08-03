@@ -14,8 +14,9 @@ The Apache Gora open source framework provides an in-memory data model and persi
 * Make sure you have Hbase installed and working on your machine
 * As a default, gora.properties should already have Hbase as the default database, if not, then modify gora.properties file by changing the default: 
 ``` gora.datastore.default=org.apache.gora.hbase.store.HBaseStore ```
+
 * As a default, Gora should already have an Hbase mapping file. If not, create a mapping file with the name “gora-hbase-mapping.xml” and paste the following content:
-'''
+```
 <gora-otd>
   <table name="Pageview"> <!-- optional descriptors for tables -->
     <family name="common"/> <!-- This can also have params like compression, bloom filters -->
@@ -40,8 +41,9 @@ The Apache Gora open source framework provides an in-memory data model and persi
     <field name="metric" family="common" qualifier="metric"/>
   </class>
 
-</gora-otd>
-'''
+</gora-otd> ```
+
+
 * Compile Gora with the command: 
     $ mvn clean install
 * If you have already compiled Gora, use the following command instead: 
