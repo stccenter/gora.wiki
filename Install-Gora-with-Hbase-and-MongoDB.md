@@ -96,7 +96,7 @@ $ bin/hbase shell
       <version>${project.version}</version>
     </dependency>
 ```
-  Replace ${project.version} by MongoDB version 
+     Replace ${project.version} by MongoDB version 
 * Edit the file /etc/hosts as follows:
 ```
 ##
@@ -111,7 +111,7 @@ $ bin/hbase shell
 ::1             localhost
 fe80::1%lo0     localhost
 ```
-make sure your replace “LMC-056430” by your computer name. 
+     make sure your replace “LMC-056430” by your computer name. 
 * If you have already compiled Gora, recompile using the command: 
 ```
 $ mvn clean install –DskipTests
@@ -135,7 +135,7 @@ For more information about this error, visit https://stackoverflow.com/questions
 
 ![](https://raw.githubusercontent.com/stccenter/gora/master/Images/hadoop_library_error.png)
 
-To fix this error, make sure you start your shell before using Gora 
+To fix this error, make sure you start your shell before using Gora and that your database is set up correctly
 
 3- Connection refused error
 
