@@ -143,11 +143,7 @@ To fix this error, make sure you start your shell before using Gora and that you
 
 To fix this error, enable Remote Login. In mac, go to Apple -> System Preference -> Sharing and check Remote Login
 
-4- Class path contains multiple SLF4J bindings error
 
-![](https://raw.githubusercontent.com/stccenter/gora/master/Images/multiple_file_error.png)
-
-To fix this error, Remove slf4j-simple-1.6.6.jar file 
 
  
 
