@@ -97,6 +97,34 @@ $ bin/hbase shell
     </dependency>
 ```
    Replace ${project.version} by MongoDB version 
+
+* Edit the file gora.properties as follows:
+
+```
+gora.datastore.autocreateschema=true
+gora.datastore.default=org.apache.gora.mongodb.store.MongoStore
+gora.mongodb.override_hadoop_configuration=false
+gora.mongodb.mapping.file=/gora-mongodb-mapping.xml
+gora.mongodb.servers=localhost:27017
+gora.mongodb.db=test
+gora.mongodb.readpreference=primary
+gora.mongodb.writeconcern=acknowledged
+
+gora.datastore.autocreateschema=true
+gora.sqlstore.jdbc.driver=org.hsqldb.jdbcDriver
+gora.sqlstore.jdbc.url=jdbc:hsqldb:file:./hsql-data
+
+gora.solrstore.solr.url=http://localhost:8983/solr
+gora.solrstore.solr.commitwithin=0
+gora.solrstore.solr.batchsize=100
+gora.solrstore.solr.solrjserver=http
+
+#JCache dataStore properties
+gora.cache.datastore.default=org.apache.gora.jcache.store.JCacheStore
+gora.datastore.jcache.provider=com.hazelcast.cache.impl.HazelcastServerCachingProvider
+gora.datastore.jcache.hazelcast.config=hazelcast.xml
+```
+
 * Edit the file /etc/hosts as follows:
 ```
 ##
